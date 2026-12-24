@@ -61,87 +61,87 @@ The sector is **moderately fragmented**: foundational data and CRM incumbents (P
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub stars (descending). Click any star badge to view its stargazers.
+Sorted by GitHub_Stars (descending). Click any Stars_Badge to view its stargazers.
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Self-hostable workflow automation platform combining deterministic API triggers with LangChain AI agents, vector memory, and human-in-the-loop Slack/Teams approvals.
 
-- **[AutoGPT (`Significant-Gravitas/AutoGPT`)](https://github.com/Significant-Gravitas/AutoGPT)** [![GitHub Stars](https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=social&color=white)](https://github.com/Significant-Gravitas/AutoGPT/stargazers)  
+- **[AutoGPT (`Significant-Gravitas/AutoGPT`)](https://github.com/Significant-Gravitas/AutoGPT)** [![GitHub_Stars](https://img.shields.io/github/stars/Significant-Gravitas/AutoGPT?style=social&color=white)](https://github.com/Significant-Gravitas/AutoGPT/stargazers)  
   Open-source autonomous AI agent platform and visual workflow builder enabling continuous, goal-driven task execution, data retrieval, and tool orchestration.
 
-- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
+- **[Dify (`langgenius/dify`)](https://github.com/langgenius/dify)** [![GitHub_Stars](https://img.shields.io/github/stars/langgenius/dify?style=social&color=white)](https://github.com/langgenius/dify/stargazers)  
   Comprehensive open-source LLM app development and agentic workflow platform featuring a visual canvas, RAG knowledge pipelines, custom API tools, and observability.
 
-- **[Model Context Protocol Servers (`modelcontextprotocol/servers`)](https://github.com/modelcontextprotocol/servers)** [![GitHub Stars](https://img.shields.io/github/stars/modelcontextprotocol/servers?style=social&color=white)](https://github.com/modelcontextprotocol/servers/stargazers)  
+- **[Model Context Protocol Servers (`modelcontextprotocol/servers`)](https://github.com/modelcontextprotocol/servers)** [![GitHub_Stars](https://img.shields.io/github/stars/modelcontextprotocol/servers?style=social&color=white)](https://github.com/modelcontextprotocol/servers/stargazers)  
   Open-source standard and reference server collection enabling AI agents to securely query PostgreSQL, SQLite, GitHub, Slack, Google Drive, and internal APIs.
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Open-source enterprise BI and data exploration platform frequently paired with Text-to-SQL agents and MCP extensions for governed semantic metrics and dashboarding.
 
-- **[Mem0 (`mem0ai/mem0`)](https://github.com/mem0ai/mem0)** [![GitHub Stars](https://img.shields.io/github/stars/mem0ai/mem0?style=social&color=white)](https://github.com/mem0ai/mem0/stargazers)  
+- **[Mem0 (`mem0ai/mem0`)](https://github.com/mem0ai/mem0)** [![GitHub_Stars](https://img.shields.io/github/stars/mem0ai/mem0?style=social&color=white)](https://github.com/mem0ai/mem0/stargazers)  
   Open-source universal memory layer for AI agents providing persistent user, session, and organizational memory across multi-step enterprise workflows.
 
-- **[LiteLLM (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** [![GitHub Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
+- **[LiteLLM (`BerriAI/litellm`)](https://github.com/BerriAI/litellm)** [![GitHub_Stars](https://img.shields.io/github/stars/BerriAI/litellm?style=social&color=white)](https://github.com/BerriAI/litellm/stargazers)  
   Open-source LLM gateway and proxy enabling enterprise AI agents to route, load-balance, and track spend across 100+ model providers with unified OpenAI-compatible APIs.
 
-- **[CrewAI (`crewAIInc/crewAI`)](https://github.com/crewAIInc/crewAI)** [![GitHub Stars](https://img.shields.io/github/stars/crewAIInc/crewAI?style=social&color=white)](https://github.com/crewAIInc/crewAI/stargazers)  
+- **[CrewAI (`crewAIInc/crewAI`)](https://github.com/crewAIInc/crewAI)** [![GitHub_Stars](https://img.shields.io/github/stars/crewAIInc/crewAI?style=social&color=white)](https://github.com/crewAIInc/crewAI/stargazers)  
   Popular open-source Python framework for orchestrating role-playing, autonomous AI agents that collaborate to solve complex research, data analysis, and workflow automation tasks.
 
-- **[AutoGen & AG2 (`microsoft/autogen`)](https://github.com/microsoft/autogen)** [![GitHub Stars](https://img.shields.io/github/stars/microsoft/autogen?style=social&color=white)](https://github.com/microsoft/autogen/stargazers)  
+- **[AutoGen & AG2 (`microsoft/autogen`)](https://github.com/microsoft/autogen)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/autogen?style=social&color=white)](https://github.com/microsoft/autogen/stargazers)  
   Open-source multi-agent conversation and event-driven programming framework from Microsoft enabling autonomous agents to write/execute code, query data, and collaborate with humans.
 
-- **[Flowise (`FlowiseAI/Flowise`)](https://github.com/FlowiseAI/Flowise)** [![GitHub Stars](https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social&color=white)](https://github.com/FlowiseAI/Flowise/stargazers)  
+- **[Flowise (`FlowiseAI/Flowise`)](https://github.com/FlowiseAI/Flowise)** [![GitHub_Stars](https://img.shields.io/github/stars/FlowiseAI/Flowise?style=social&color=white)](https://github.com/FlowiseAI/Flowise/stargazers)  
   Drag-and-drop open-source visual builder for constructing multi-agent flows, tool-calling assistants, and enterprise RAG pipelines on top of LangChain and LlamaIndex.
 
-- **[LlamaIndex (`run-llama/llama_index`)](https://github.com/run-llama/llama_index)** [![GitHub Stars](https://img.shields.io/github/stars/run-llama/llama_index?style=social&color=white)](https://github.com/run-llama/llama_index/stargazers)  
+- **[LlamaIndex (`run-llama/llama_index`)](https://github.com/run-llama/llama_index)** [![GitHub_Stars](https://img.shields.io/github/stars/run-llama/llama_index?style=social&color=white)](https://github.com/run-llama/llama_index/stargazers)  
   Leading open-source data framework for LLM applications providing agentic RAG, SQL query engines, document parsing (`LlamaParse`), and 150+ enterprise data connectors.
 
-- **[LangGraph (`langchain-ai/langgraph`)](https://github.com/langchain-ai/langgraph)** [![GitHub Stars](https://img.shields.io/github/stars/langchain-ai/langgraph?style=social&color=white)](https://github.com/langchain-ai/langgraph/stargazers)  
+- **[LangGraph (`langchain-ai/langgraph`)](https://github.com/langchain-ai/langgraph)** [![GitHub_Stars](https://img.shields.io/github/stars/langchain-ai/langgraph?style=social&color=white)](https://github.com/langchain-ai/langgraph/stargazers)  
   Flagship open-source framework for building stateful, cyclic, multi-actor AI agents with built-in PostgreSQL/SQLite persistence checkpointers, streaming, and human-in-the-loop interrupts.
 
-- **[Agno (`agno-agi/agno`)](https://github.com/agno-agi/agno)** [![GitHub Stars](https://img.shields.io/github/stars/agno-agi/agno?style=social&color=white)](https://github.com/agno-agi/agno/stargazers)  
+- **[Agno (`agno-agi/agno`)](https://github.com/agno-agi/agno)** [![GitHub_Stars](https://img.shields.io/github/stars/agno-agi/agno?style=social&color=white)](https://github.com/agno-agi/agno/stargazers)  
   High-performance open-source framework (formerly Phidata) for building multimodal AI agents with memory, knowledge, tools, and reasoning capabilities.
 
-- **[DSPy (`stanfordnlp/dspy`)](https://github.com/stanfordnlp/dspy)** [![GitHub Stars](https://img.shields.io/github/stars/stanfordnlp/dspy?style=social&color=white)](https://github.com/stanfordnlp/dspy/stargazers)  
+- **[DSPy (`stanfordnlp/dspy`)](https://github.com/stanfordnlp/dspy)** [![GitHub_Stars](https://img.shields.io/github/stars/stanfordnlp/dspy?style=social&color=white)](https://github.com/stanfordnlp/dspy/stargazers)  
   Declarative open-source framework from Stanford NLP for algorithmically optimizing LLM prompts, weights, and multi-hop data agent pipelines rather than brittle manual prompt engineering.
 
-- **[Khoj (`khoj-ai/khoj`)](https://github.com/khoj-ai/khoj)** [![GitHub Stars](https://img.shields.io/github/stars/khoj-ai/khoj?style=social&color=white)](https://github.com/khoj-ai/khoj/stargazers)  
+- **[Khoj (`khoj-ai/khoj`)](https://github.com/khoj-ai/khoj)** [![GitHub_Stars](https://img.shields.io/github/stars/khoj-ai/khoj?style=social&color=white)](https://github.com/khoj-ai/khoj/stargazers)  
   Self-hostable open-source AI personal and team assistant searching local documents, Notion, and web sources with scheduled automations.
 
-- **[Onyx (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+- **[Onyx (`onyx-dot-app/onyx`)](https://github.com/onyx-dot-app/onyx)** [![GitHub_Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   Flagship open-source enterprise AI assistant (formerly Danswer) and Glean alternative connecting 40+ workplace tools (Slack, Confluence, Google Drive, Jira, GitHub) with document-level access permissions.
 
-- **[OpenAI Agents SDK (`openai/openai-agents-python`)](https://github.com/openai/openai-agents-python)** [![GitHub Stars](https://img.shields.io/github/stars/openai/openai-agents-python?style=social&color=white)](https://github.com/openai/openai-agents-python/stargazers)  
+- **[OpenAI Agents SDK (`openai/openai-agents-python`)](https://github.com/openai/openai-agents-python)** [![GitHub_Stars](https://img.shields.io/github/stars/openai/openai-agents-python?style=social&color=white)](https://github.com/openai/openai-agents-python/stargazers)  
   Lightweight open-source multi-agent orchestration SDK featuring agent handoffs, input/output guardrails, tracing, and Model Context Protocol (MCP) tool servers.
 
-- **[smolagents (`huggingface/smolagents`)](https://github.com/huggingface/smolagents)** [![GitHub Stars](https://img.shields.io/github/stars/huggingface/smolagents?style=social&color=white)](https://github.com/huggingface/smolagents/stargazers)  
+- **[smolagents (`huggingface/smolagents`)](https://github.com/huggingface/smolagents)** [![GitHub_Stars](https://img.shields.io/github/stars/huggingface/smolagents?style=social&color=white)](https://github.com/huggingface/smolagents/stargazers)  
   Minimalist, code-first open-source agent library from Hugging Face where agents write and execute sandboxed Python code directly to manipulate data and call tools.
 
-- **[Mastra (`mastra-ai/mastra`)](https://github.com/mastra-ai/mastra)** [![GitHub Stars](https://img.shields.io/github/stars/mastra-ai/mastra?style=social&color=white)](https://github.com/mastra-ai/mastra/stargazers)  
+- **[Mastra (`mastra-ai/mastra`)](https://github.com/mastra-ai/mastra)** [![GitHub_Stars](https://img.shields.io/github/stars/mastra-ai/mastra?style=social&color=white)](https://github.com/mastra-ai/mastra/stargazers)  
   Open-source TypeScript AI agent framework featuring durable workflows, memory management, RAG pipelines, evals, and Model Context Protocol (MCP) integrations.
 
-- **[Haystack (`deepset-ai/haystack`)](https://github.com/deepset-ai/haystack)** [![GitHub Stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=social&color=white)](https://github.com/deepset-ai/haystack/stargazers)  
+- **[Haystack (`deepset-ai/haystack`)](https://github.com/deepset-ai/haystack)** [![GitHub_Stars](https://img.shields.io/github/stars/deepset-ai/haystack?style=social&color=white)](https://github.com/deepset-ai/haystack/stargazers)  
   Production-grade open-source AI orchestration framework in Python for building composable RAG pipelines, tool-using agents, and hybrid search systems.
 
-- **[Letta (`letta-ai/letta`)](https://github.com/letta-ai/letta)** [![GitHub Stars](https://img.shields.io/github/stars/letta-ai/letta?style=social&color=white)](https://github.com/letta-ai/letta/stargazers)  
+- **[Letta (`letta-ai/letta`)](https://github.com/letta-ai/letta)** [![GitHub_Stars](https://img.shields.io/github/stars/letta-ai/letta?style=social&color=white)](https://github.com/letta-ai/letta/stargazers)  
   Open-source stateful agent framework (formerly MemGPT) providing self-editing long-term memory and persistent context management across sessions.
 
-- **[PandasAI (`sinaptik-ai/pandas-ai`)](https://github.com/sinaptik-ai/pandas-ai)** [![GitHub Stars](https://img.shields.io/github/stars/sinaptik-ai/pandas-ai?style=social&color=white)](https://github.com/sinaptik-ai/pandas-ai/stargazers)  
+- **[PandasAI (`sinaptik-ai/pandas-ai`)](https://github.com/sinaptik-ai/pandas-ai)** [![GitHub_Stars](https://img.shields.io/github/stars/sinaptik-ai/pandas-ai?style=social&color=white)](https://github.com/sinaptik-ai/pandas-ai/stargazers)  
   Open-source conversational data analysis library and platform allowing users to chat with DataFrames, SQL databases, and Parquet files to generate code, metrics, and visualizations.
 
-- **[Vanna (`vanna-ai/vanna`)](https://github.com/vanna-ai/vanna)** [![GitHub Stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
+- **[Vanna (`vanna-ai/vanna`)](https://github.com/vanna-ai/vanna)** [![GitHub_Stars](https://img.shields.io/github/stars/vanna-ai/vanna?style=social&color=white)](https://github.com/vanna-ai/vanna/stargazers)  
   Open-source RAG-based Text-to-SQL AI agent framework in Python that trains on your DDL schemas, documentation, and historical SQL queries to generate accurate warehouse analytics.
 
-- **[PydanticAI (`pydantic/pydantic-ai`)](https://github.com/pydantic/pydantic-ai)** [![GitHub Stars](https://img.shields.io/github/stars/pydantic/pydantic-ai?style=social&color=white)](https://github.com/pydantic/pydantic-ai/stargazers)  
+- **[PydanticAI (`pydantic/pydantic-ai`)](https://github.com/pydantic/pydantic-ai)** [![GitHub_Stars](https://img.shields.io/github/stars/pydantic/pydantic-ai?style=social&color=white)](https://github.com/pydantic/pydantic-ai/stargazers)  
   Modern, type-safe open-source Python agent framework built by the Pydantic team offering structured schema validation, dependency injection, and model-agnostic tool calling.
 
-- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub Stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
+- **[Wren AI (`Canner/WrenAI`)](https://github.com/Canner/WrenAI)** [![GitHub_Stars](https://img.shields.io/github/stars/Canner/WrenAI?style=social&color=white)](https://github.com/Canner/WrenAI/stargazers)  
   Open-source GenBI (Generative Business Intelligence) agent empowering teams to query PostgreSQL, BigQuery, Snowflake, DuckDB, and ClickHouse in natural language with semantic modeling.
 
-- **[E2B (`e2b-dev/E2B`)](https://github.com/e2b-dev/E2B)** [![GitHub Stars](https://img.shields.io/github/stars/e2b-dev/E2B?style=social&color=white)](https://github.com/e2b-dev/E2B/stargazers)  
+- **[E2B (`e2b-dev/E2B`)](https://github.com/e2b-dev/E2B)** [![GitHub_Stars](https://img.shields.io/github/stars/e2b-dev/E2B?style=social&color=white)](https://github.com/e2b-dev/E2B/stargazers)  
   Open-source secure cloud sandbox runtime built on Firecracker microVMs allowing AI data agents to safely execute generated Python, SQL, and shell code in isolation.
 
-- **[R2R (`SciPhi-AI/R2R`)](https://github.com/SciPhi-AI/R2R)** [![GitHub Stars](https://img.shields.io/github/stars/SciPhi-AI/R2R?style=social&color=white)](https://github.com/SciPhi-AI/R2R/stargazers)  
+- **[R2R (`SciPhi-AI/R2R`)](https://github.com/SciPhi-AI/R2R)** [![GitHub_Stars](https://img.shields.io/github/stars/SciPhi-AI/R2R?style=social&color=white)](https://github.com/SciPhi-AI/R2R/stargazers)  
   Advanced open-source AI retrieval and agentic RAG system featuring hybrid search, knowledge graphs, multimodal ingestion, and granular user/collection access control.
 
 ---
@@ -176,3 +176,12 @@ You can also support ongoing curation and open-source work by buying me a coffee
 ## ⚠️ Disclaimer
 
 This list is for informational purposes only. Pricing, free tier limits, valuations, and revenue figures are based on publicly available data as of December 2026 and are subject to change.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-AI-Data-Agents&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-AI-Data-Agents_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-AI-Data-Agents_growth.svg">
+  </picture>
+</a>
